@@ -6,7 +6,7 @@ topics: ["macOS", "php", "anyenv", "phpenv"]
 published: true
 ---
 
-手元の Macbook に ~~phpenv~~ `anyenv` + `phpenv` 環境で PHP 8 (2021/8/16 修正) をインストールした作業メモ。
+手元の Macbook に ~~phpenv~~ `anyenv` + `phpenv`環境で PHP 8 (2021/8/16 修正) をインストールした作業メモ。
 元々色々とパッケージがインストールされていただろう環境での作業なので再現性はなさそうだが、エラーメッセージにしたがって作業していけば大丈夫。
 
 ## 環境
@@ -47,12 +47,12 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811213401.log'.
 [Warn]: Aborting build.
 ```
 
-`bzip2` がないと怒られた。
+`bzip2`がないと怒られた。
 
 ### bzip2
 
 [こちら](https://qiita.com/takeshi81/items/72e0010454f05bf97639)を参照。
-`bzip2` は Homebrew でインストールしていたが、インストールプロセスからは見えなかったらしい。
+`bzip2`は Homebrew でインストールしていたが、インストールプロセスからは見えなかったらしい。
 環境変数から、`bzip2`の場所を渡してあげる。
 
 ```
@@ -93,7 +93,7 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811213852.log'.
 [Warn]: Aborting build.
 ```
 
-`libpng` がないと怒られた。
+`libpng`がないと怒られた。
 
 ### libpng
 
@@ -150,7 +150,7 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811214349.log'.
 [Warn]: Aborting build.
 ```
 
-`libjpeg` がないと怒られた。
+`libjpeg`がないと怒られた。
 
 ### libjpeg
 
@@ -339,7 +339,7 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811222338.log'.
 [Warn]: Aborting build.
 ```
 
-`libtidy` がないと怒られた。
+`libtidy`がないと怒られた。
 
 ## tidy-html5
 
@@ -396,7 +396,7 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811222857.log'.
 [Warn]: Aborting build.
 ```
 
-`libzip` がないと怒られた。
+`libzip`がないと怒られた。
 
 ## libzip
 
@@ -451,7 +451,7 @@ The full Log is available at '/tmp/php-build.8.0.9.20210811223422.log'.
 
 > PEAR package PHP_Archive not installed: generated phar will require PHP's phar extension be enabled.
 
-これはググると `autoconf` がないことによるエラーのよう。
+これはググると`autoconf`がないことによるエラーのよう。
 
 ## autoconf
 

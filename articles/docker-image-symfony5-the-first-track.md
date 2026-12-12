@@ -8,7 +8,7 @@ published: true
 
 ## TL;DR
 
-["Symfony 5: The Fast Track"](https://symfony.com/book) を試す環境づくりが面倒な感じになったので Docker イメージを作った。
+["Symfony 5: The Fast Track"](https://symfony.com/book)を試す環境づくりが面倒な感じになったので Docker イメージを作った。
 
 https://hub.docker.com/r/massat/symfony5-the-fast-track
 
@@ -21,10 +21,10 @@ https://hub.docker.com/r/massat/symfony5-the-fast-track
 https://zenn.dev/massat/articles/symfony5-the-first-track-1
 
 > We will use Docker for services, but I like to have PHP installed on my local computer for performance, stability, and simplicity reasons. Call me old school if you like, but the combination of a local PHP and Docker services is the perfect combo for me.
-> ( https://symfony.com/doc/current/the-fast-track/en/1-tools.html#php より )
+> ( <https://symfony.com/doc/current/the-fast-track/en/1-tools.html#php>より )
 
 とあるように"The Fast Track"の著者はローカルマシンに PHP をインストールして使うのが好みらしい。
-入門する上でそれに倣って環境を作ろうとしたが `anyenv` `phpenv` 周りでハマってしまった格好。
+入門する上でそれに倣って環境を作ろうとしたが`anyenv` `phpenv`周りでハマってしまった格好。
 
 ローカルマシンに PHP をインストールするのは諦めて、 Docker イメージを作って進めることにした。
 
