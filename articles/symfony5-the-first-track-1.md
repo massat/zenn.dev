@@ -8,15 +8,15 @@ published: true
 
 ## TL;DR
 
-Symfony5 の入門として [The Fast Track \- 基礎から最速で学ぶ Symfony 5 入門 \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/index.html) の環境を手元に PHP 8 で作ろうとした。しかし `anyenv` + `phpenv` 環境だとうまくいかなかった。
+Symfony5 の入門として[The Fast Track \- 基礎から最速で学ぶ Symfony 5 入門 \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/index.html)の環境を手元に PHP 8 で作ろうとした。しかし`anyenv` + `phpenv`環境だとうまくいかなかった。
 
 https://symfony.com/doc/current/the-fast-track/ja/index.html
 
 ## はじめに
 
-Symfony5 に興味を持ったので、とっかかりとして [The Fast Track \- 基礎から最速で学ぶ Symfony 5 入門 \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/index.html) を追ってみることにした。
+Symfony5 に興味を持ったので、とっかかりとして[The Fast Track \- 基礎から最速で学ぶ Symfony 5 入門 \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/index.html)を追ってみることにした。
 
-まずは [ステップ 1: 作業環境を確認する \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/1-tools.html) にしたがって、手元の Macbook に環境を作ってみた。
+まずは[ステップ 1: 作業環境を確認する \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/1-tools.html)にしたがって、手元の Macbook に環境を作ってみた。
 
 ## 作業
 
@@ -26,7 +26,7 @@ Symfony5 に興味を持ったので、とっかかりとして [The Fast Track 
 
 https://zenn.dev/massat/articles/install-php8-with-phpenv
 
-`phpenv` でローカルでは `8.0.9` を使うように設定。
+`phpenv`でローカルでは`8.0.9`を使うように設定。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ phpenv local 8.0.9
@@ -110,11 +110,11 @@ zlib
 
 #### pecl
 
-`redis` は `pecl` で入れることを記憶していたが、[こちら](install-php8-with-phpenv)の状態では入っていなかった。 `--with-pear` オプションをつけて再度インストールした。
+`redis`は`pecl`で入れることを記憶していたが、[こちら](install-php8-with-phpenv)の状態では入っていなかった。 `--with-pear`オプションをつけて再度インストールした。
 
 #### Redis
 
-`pecl` でインストール。
+`pecl`でインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ pecl install redis
@@ -134,7 +134,7 @@ redis
 
 #### intl
 
-`--enable-intl` オプションを追加してインストール。
+`--enable-intl`オプションを追加してインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ PHP_BUILD_CONFIGURE_OPTS="--with-pear --enable-intl --with-bz2=$(brew --prefix bzip2) --with-iconv=$(brew --prefix libiconv)" PKG_CONFIG_PATH="$(brew --prefix icu4c)/lib/pkgconfig" phpenv install 8.0.9
@@ -147,7 +147,7 @@ intl
 
 #### pdo-pgsql
 
-Homebrew で `postgresql` をインストール。
+Homebrew で`postgresql`をインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ brew install postgresql
@@ -155,7 +155,7 @@ Homebrew で `postgresql` をインストール。
 (略)
 ```
 
-`--with-pdo-pgsql` オプションを追加してインストール。
+`--with-pdo-pgsql`オプションを追加してインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ PHP_BUILD_CONFIGURE_OPTS="--with-pear --enable-intl --with-pdo-pgsql=$(brew --prefix postgresql) --with-bz2=$(brew --prefix bzip2) --with-iconv=$(brew --prefix libiconv)" PKG_CONFIG_PATH="$(brew --prefix icu4c)/lib/pkgconfig" phpenv install 8.0.9
@@ -168,13 +168,13 @@ pdo_pgsql
 
 #### amqp
 
-Homebrew で `rabbitmq-c` をインストール。
+Homebrew で`rabbitmq-c`をインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ brew install rabbitmq-c
 ```
 
-pecl で `amqp` をインストール。amqp は作業段階では PHP 8 をサポートしてるバージョンが `1.11.0beta` しかないので、これを指定する。
+pecl で`amqp`をインストール。amqp は作業段階では PHP 8 をサポートしてるバージョンが`1.11.0beta`しかないので、これを指定する。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ pecl install amqp-1.11.0beta
@@ -192,13 +192,13 @@ amqp
 
 #### sodium
 
-Homebrew で `libsodium` をインストール。
+Homebrew で`libsodium`をインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ brew install libsodium
 ```
 
-`--with-sodium` オプションを追加してインストール。
+`--with-sodium`オプションを追加してインストール。
 
 ```
 ➜  symfony5-the-fast-track git:(main) ✗ PHP_BUILD_CONFIGURE_OPTS="--with-pear --enable-intl --with-pdo-pgsql=$(brew --prefix postgresql) --with-sodium=$(brew --prefix libsodium) --with-bz2=$(brew --prefix bzip2) --with-iconv=$(brew --prefix libiconv)" PKG_CONFIG_PATH="$(brew --prefix icu4c)/lib/pkgconfig" phpenv install 8.0.9
@@ -222,7 +222,7 @@ zip
 
 https://getcomposer.org/
 
-[Composer](https://getcomposer.org/download/) にある通りインストール。
+[Composer](https://getcomposer.org/download/)にある通りインストール。
 
 ```
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
@@ -237,7 +237,7 @@ php -r "unlink('composer-setup.php');"
 
 ### Symfony CLI
 
-[ステップ 1: 作業環境を確認する \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/1-tools.html#symfony-cli) の通りにインストール。
+[ステップ 1: 作業環境を確認する \(Symfony Docs\)](https://symfony.com/doc/current/the-fast-track/ja/1-tools.html#symfony-cli)の通りにインストール。
 
 https://symfony.com/doc/current/the-fast-track/ja/1-tools.html#symfony-cli
 
@@ -274,7 +274,7 @@ Symfony CLI には The Fast Track プロジェクト向けの環境をチェッ�
   You should fix the reported issues before starting reading the book.
 ```
 
-`phpenv` で指定した `8.0.9` ではなく `/usr/bin/php` の `7.3.24` が参照されている。
+`phpenv`で指定した`8.0.9`ではなく`/usr/bin/php`の`7.3.24`が参照されている。
 Symfony CLI にはローカルの使用可能な PHP 環境を一覧できるコマンドがあるので、それにて確認をしてみる。
 
 ```
@@ -292,14 +292,14 @@ To control the version used in a directory, create a .php-version file that cont
 If you're using SymfonyCloud, the version can also be specified in the .symfony.cloud.yaml file.
 ```
 
-`8.0.9` が指定されていることは認識されているものの `but this version is not available` と記述されている。 🤔
-「え、PHP 8 は対応してないの？」と思ったが、ググってたら [こちら](https://zenn.dev/chatii/articles/c464eae220334c) で `anyenv` + `phpenv` の環境に対応していないと述べられていた。(どのように推測なされたかの記述はなかった)
+`8.0.9`が指定されていることは認識されているものの`but this version is not available`と記述されている。 🤔
+「え、PHP 8 は対応してないの？」と思ったが、ググってたら[こちら](https://zenn.dev/chatii/articles/c464eae220334c)で`anyenv` + `phpenv`の環境に対応していないと述べられていた。(どのように推測なされたかの記述はなかった)
 
 https://zenn.dev/chatii/articles/c464eae220334c
 
 ## おわり
 
 - PHP 8 に対応していない?と一瞬思ったが、違う原因によるらしいことがすぐに見つかってまぁよかった。
-- `anyenv` + `phpenv` 環境と `phpenv` だけでの環境とで、差が出ているのが気になる。
+- `anyenv` + `phpenv`環境と`phpenv`だけでの環境とで、差が出ているのが気になる。
 - まだ触り始めたばかりだけど、Symfony5 の重厚感にちょっと食あたり気味。
   - 入門記事のサンプルプロジェクトが CLI に同梱されてるとか。
